@@ -1,74 +1,39 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Le musée du jour - la carte</title>
-    <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
-      <!-- Palier 1, étape 1 : écrivez la carte sous cette ligne. -->
-       <header>
-        <p class="nom-site">Musées de Bretagne</p>
-        <nav>
-         <a href="#musee"></a>
-         <a href="#infos"></a>
-         <a href="#autres"></a>
-        </nav>
-       </header>
-    <main>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Musées de Bretagne</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 
-      <section id="musee-du-jour">
-        <div id="carte-musee"></div>
-      </section>
+<body>
+  <header>
+    <p>Musées de Bretagne</p>
+  </header>
 
-      <section id="musee">
-        <div id="fiche-musee"></div>
-      </section>
+  <main>
+    <article>
+      <img
+        src="images/musee-carte-postale.webp"
+        alt="La maison en granit du musée, au toit d'ardoise"
+      >
 
-      <section id="infos">
-        <h2>Info Pratiques</h2>
-        <article class="bloc-info">
-          <h3>Horaires</h3>
-          <p>Du mardi au dimanche, de 10 h à 18 h. Fermé le lundi.</p>
-        </article>
+      <p>Gratuit le dimanche</p>
 
-        <article class="bloc-info">
-          <h3>Adresse</h3>
-          <p>3 quai des Brumes, Port-Morvan.</p>
-        </article>
-      </section>
+      <h1>Musée de la carte postale</h1>
+      <p>Port-Morvan</p>
 
-      <section id="choisir-un-jour">
-        <label for=jour>Choissisez un jour</label>
+      <p>
+        Plus de 20 000 cartes postales racontent les ports bretons d'hier.
+      </p>
 
-       <select id="jour">
-      <option value="lundi">lundi</option>
-       <option value="mardi">mardi</option>
-       <option value="mercredi">mercredi</option>
-       <option value="jeudi">jeudi</option>
-       <option value="vendredi">vendredi</option>
-       <option value="samedi">samedi</option>
-       <option value="dimanche">dimanche</option>
-      </select>
-      </section>
+      <a href="index.html">Voir la fiche</a>
+    </article>
+  </main>
 
-      <section id="autres">
-        <h2>Autre musée</h2>
-        <div id="liste-musees"></div>
-      </section>
-    </main>
-    <footer>
-       <p>Musées et villes inventés pour le cours DWWM.</p>
-          <p>
-      Photos : Pascal Bernardon, Sarah Sheedy,
-      Ousseynou Cissé et mana5280, sur Unsplash.
-    </p>
-
-    <p>
-      Police Atkinson Hyperlegible, Braille Institute,
-      licence SIL Open Font License 1.1.
-    </p>
-    </footer>
-  </body>
+  <footer>
+    <p>Musées et villes inventés pour le cours DWWM.</p>
+  </footer>
+</body>
 </html>

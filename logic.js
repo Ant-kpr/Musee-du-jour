@@ -11,12 +11,22 @@
 //      import { DAYS } from './musees.js';
 // Lancez les tests depuis semaine-09 : node --test defi-01-musee-du-jour.defi.test.js
 
+import { DAYS } from './musees.js';
+
 export function isOpen(museum, day) {
   // TODO: replace the line below with your code.
-  return null;
+  return museum.days.includes(day);
 }
 
 export function openingText(museum, day) {
   // TODO: replace the line below with your code.
-  return '';
+ if (!DAYS.includes(day)) {
+    throw new Error(`Jour inconnu : ${day}`);
+  }
+
+  if (isOpen(museum, day)) {
+    return `Ouvert le ${day}, ${museum.hours}.`;
+  }
+
+  return `Fermé le ${day}.`;
 }
