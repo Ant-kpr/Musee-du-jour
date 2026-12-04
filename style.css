@@ -9,5 +9,12 @@
 
 
 :root{
-    
-}
+  --couleur-encre: #1c1e21;
+  --couleur-discret: #5b5f66;
+  --couleur-papier: #faf6ef;
+  --couleur-bord: #e4dccd;
+  --couleur-brique: #9c3d1f;
+  --couleur-brique-fonce: #6e2a14;
+  --couleur-soleil: #f2c14e;
+  --blanc: #ffffff;
+} 
