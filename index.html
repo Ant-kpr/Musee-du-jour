@@ -5,46 +5,41 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Musée de la carte postale | Musées de Bretagne</title>
   <link rel="stylesheet" href="style.css">
-  <script type="module" src="app.js"></script>
+  <script type="module" src="logic.js"></script>
 </head>
 
 <body>
   <header>
     <a href="carte.html">Musées de Bretagne</a>
 
-    <nav>
+<nav>
       <a href="#musee">Le musée</a>
       <a href="#infos">Infos pratiques</a>
       <a href="#autres">Autres musées</a>
     </nav>
   </header>
 
-  <main>
+<main>
     <section id="musee">
       <p>Port-Morvan</p>
       <h1>Musée de la carte postale</h1>
 
-      <img
-        src="images/musee-carte-postale.webp"
-        alt="La maison en granit du musée, au toit d'ardoise"
-      >
+<img src="images/musee-carte-postale.webp" alt="La maison en granit du musée, au toit d'ardoise">
 
-      <p>
-        Plus de 20 000 cartes postales racontent les ports bretons d'hier :
+        <p>Plus de 20 000 cartes postales racontent les ports bretons d'hier :
         les quais, les bateaux, les marchés. Une salle montre comment une
-        carte postale était imprimée, il y a cent ans.
-      </p>
+        carte postale était imprimée, il y a cent ans.</p>
     </section>
 
-    <section id="infos">
+<section id="infos">
       <h2>Infos pratiques</h2>
 
-      <div>
+<div>
         <h3>Horaires</h3>
         <p>Du mardi au dimanche, de 10 h à 18 h. Fermé le lundi.</p>
       </div>
 
-      <div>
+<div>
         <h3>Tarifs</h3>
         <p>
           Plein tarif : 6 €.<br>
@@ -53,17 +48,18 @@
         </p>
       </div>
 
-      <div>
+<div>
         <h3>Adresse</h3>
         <p>3 quai des Brumes, Port-Morvan.</p>
       </div>
     </section>
 
-    <section id="ouverture">
+<section id="ouverture">
       <h2>Ouvert ce jour-là ?</h2>
 
       <label for="jour">Choisissez un jour</label>
-      <select id="jour">
+
+<select id="jour">
         <option value="">Choisissez un jour</option>
         <option value="lundi">Lundi</option>
         <option value="mardi">Mardi</option>
@@ -74,13 +70,13 @@
         <option value="dimanche">Dimanche</option>
       </select>
 
-      <p id="resultat-ouverture"></p>
+<p id="resultat-ouverture"></p>
     </section>
 
-    <section id="autres">
+<section id="autres">
       <h2>Autres musées</h2>
 
-      <article>
+<article>
         <img
           src="images/maison-horloges.webp"
           alt="La tour de pierre de la Maison des horloges, avec sa grande horloge, au bout d'une ruelle"
@@ -89,10 +85,10 @@
         <h3>Maison des horloges</h3>
         <p>Saint-Kerlo</p>
         <p>Deux cents horloges, de la plus petite à la plus haute de la ville.</p>
-        <a href="#">Voir la fiche</a>
+        <a href="maison-horloges.html">Voir la fiche</a>
       </article>
 
-      <article>
+<article>
         <img
           src="images/musee-voile.webp"
           alt="De vieilles maisons de pierre au-dessus d'un petit port, avec des voiliers posés à marée basse"
@@ -101,10 +97,10 @@
         <h3>Musée de la voile</h3>
         <p>Pont-Avel</p>
         <p>Les bateaux de pêche et leurs voiles, dans un ancien entrepôt du port.</p>
-        <a href="#">Voir la fiche</a>
+        <a href="musee-voile.html">Voir la fiche</a>
       </article>
 
-      <article>
+<article>
         <img
           src="images/atelier-faiences.webp"
           alt="Les maisons anciennes à colombages de l'Atelier des faïences, sous de hauts pignons"
@@ -113,12 +109,12 @@
         <h3>Atelier des faïences</h3>
         <p>Lann-Ruz</p>
         <p>Des bols, des assiettes et un atelier pour peindre la vôtre.</p>
-        <a href="#">Voir la fiche</a>
+        <a href="atelier-faiences.html">Voir la fiche</a>
       </article>
     </section>
   </main>
 
-  <footer>
+<footer>
     <p>Musées et villes inventés pour le cours DWWM.</p>
     <p>
       Photos : Pascal Bernardon, Sarah Sheedy, Ousseynou Cissé et mana5280,
@@ -131,3 +127,4 @@
   </footer>
 </body>
 </html>
+</CodeBlock>

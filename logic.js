@@ -11,16 +11,20 @@
 //      import { DAYS } from './musees.js';
 // Lancez les tests depuis semaine-09 : node --test defi-01-musee-du-jour.defi.test.js
 
-import { DAYS } from './musees.js';
+
+// Défi de la semaine 9, palier 3 : la logique.
+// Consigne complète : la page du vendredi 04/12 après-midi.
+
+// Défi de la semaine 9, palier 3 : la logique.
+
+import { DAYS, MUSEUM } from './musees.js';
 
 export function isOpen(museum, day) {
-  // TODO: replace the line below with your code.
   return museum.days.includes(day);
 }
 
 export function openingText(museum, day) {
-  // TODO: replace the line below with your code.
- if (!DAYS.includes(day)) {
+  if (!DAYS.includes(day)) {
     throw new Error(`Jour inconnu : ${day}`);
   }
 
@@ -29,4 +33,22 @@ export function openingText(museum, day) {
   }
 
   return `Fermé le ${day}.`;
+}
+
+// Sélections du DOM
+const daySelect = document.querySelector('#jour');
+const openingResult = document.querySelector('#resultat-ouverture');
+
+// Écoute du changement de jour
+if (daySelect && openingResult) {
+  daySelect.addEventListener('change', () => {
+    const day = daySelect.value;
+
+    if (day === '') {
+      openingResult.textContent = '';
+      return;
+    }
+
+    openingResult.textContent = openingText(MUSEUM, day);
+  });
 }
